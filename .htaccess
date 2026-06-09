@@ -1,0 +1,13 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^products/?$ products.php [L,QSA]
+RewriteRule ^contact/?$ contact.php [L,QSA]
+RewriteRule ^basket/?$ basket.php [L,QSA]
+RewriteRule ^api/cart/?$ api/cart.php [L,QSA]
+RewriteRule ^api/discount/?$ api/discount.php [L,QSA]
+RewriteRule ^api/order/?$ api/order.php [L,QSA]
+RewriteRule ^api/contact/?$ api/contact.php [L,QSA]
+RewriteRule ^api/newsletter/?$ api/newsletter.php [L,QSA]
