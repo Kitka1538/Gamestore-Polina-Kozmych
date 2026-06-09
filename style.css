@@ -245,6 +245,8 @@ svg {
   transition: transform .08s ease, filter .15s ease, background .15s ease, border-color .15s ease;
 }
 
+/* nie wiem czemu ale ma pan tam różne przyciski u nawigacji */
+
 .game-btn:active {
   transform: translateY(1px)
 }
